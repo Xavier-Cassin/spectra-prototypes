@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vusion – Prototypes</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            sl: {
+              50: '#f7fbfc', 100: '#f1f7f9', 200: '#e3eaed', 300: '#d0dadd',
+              400: '#9aaab0', 500: '#677b82', 600: '#475e66', 700: '#3d5761',
+              800: '#1c3036', 900: '#102126',
+            },
+          },
+        },
+      },
+    }
+  </script>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; -webkit-font-smoothing: antialiased; background: #f7fbfc; color: #1c3036; }
+    .card { border: 1px solid #e3eaed; border-radius: 16px; padding: 24px; background: white; transition: all 0.2s; cursor: pointer; text-decoration: none; display: flex; flex-direction: column; gap: 12px; }
+    .card:hover { box-shadow: 0 8px 24px rgba(0,0,0,0.08); transform: translateY(-2px); border-color: #0c67ff; }
+    .badge { display: inline-flex; align-items: center; gap: 4px; border-radius: 9999px; padding: 3px 10px; font-size: 11px; font-weight: 600; }
+  </style>
+</head>
+<body>
+  <header class="flex items-center justify-between border-b bg-white px-6 py-3" style="border-color:#e3eaed">
+    <div class="flex items-center gap-3">
+      <div class="flex items-center justify-center rounded-lg text-white font-bold" style="width:36px;height:36px;background:#1c3036">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><polygon points="12,3 22,21 2,21" fill="white"/></svg>
+      </div>
+      <div>
+        <span class="text-base font-semibold" style="color:#1c3036">Vusion</span>
+        <span class="text-sm ml-2" style="color:#677b82">Clickable Prototypes</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="mx-auto px-6 py-8" style="max-width:960px">
+    <div class="mb-8">
+      <h1 class="text-2xl font-bold" style="color:#1c3036">Prototype Gallery</h1>
+      <p class="text-sm mt-1" style="color:#677b82">Interactive HTML prototypes built with the Spectra design system</p>
+    </div>
+
+    <div class="grid gap-5" style="grid-template-columns: repeat(auto-fill, minmax(280px, 1fr))">
+
+      <!-- System Health -->
+      <a href="system-health.html" class="card">
+        <div class="flex items-center gap-2">
+          <div class="flex items-center justify-center rounded-xl" style="width:40px;height:40px;background:#f1f7f9">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475e66" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 8v4l2.5 2.5"/></svg>
+          </div>
+          <div>
+            <p class="text-sm font-semibold" style="color:#1c3036">System Health Monitoring</p>
+            <span class="badge" style="background:#ecfdf3;color:#12b76a">Captana Health</span>
+          </div>
+        </div>
+        <p class="text-xs" style="color:#677b82">Estate health monitoring for retail camera networks. Drill down from chains to stores to individual cameras with real-time KPIs, task management, and CV model performance analysis.</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="badge" style="background:#f1f7f9;color:#475e66">KPI Dashboard</span>
+          <span class="badge" style="background:#f1f7f9;color:#475e66">Tasks</span>
+          <span class="badge" style="background:#f1f7f9;color:#475e66">CV Analysis</span>
+          <span class="badge" style="background:#f1f7f9;color:#475e66">Alerts</span>
+        </div>
+      </a>
+
+      <!-- Parallel Compliance -->
+      <a href="parallel-compliance.html" class="card">
+        <div class="flex items-center gap-2">
+          <div class="flex items-center justify-center rounded-xl" style="width:40px;height:40px;background:#f1f7f9">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475e66" stroke-width="1.5" stroke-linecap="round"><path d="M3 5h18M3 10h18M3 15h18M3 20h18"/></svg>
+          </div>
+          <div>
+            <p class="text-sm font-semibold" style="color:#1c3036">Parallel Compliance</p>
+            <span class="badge" style="background:#eff6ff;color:#0c67ff">VisionLive</span>
+          </div>
+        </div>
+        <p class="text-xs" style="color:#677b82">Monitor out-of-shelf rates, assortment compliance, and planogram compliance across retail chains. Filter by chain, store, and level with trend charts and breakdowns.</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="badge" style="background:#fef2f2;color:#f04438">Out-of-Shelf</span>
+          <span class="badge" style="background:#eff6ff;color:#0c67ff">Assortment</span>
+          <span class="badge" style="background:#ecfdf3;color:#12b76a">Planogram</span>
+        </div>
+      </a>
+
+      <!-- Insight Analysis -->
+      <a href="insight-analysis.html" class="card">
+        <div class="flex items-center gap-2">
+          <div class="flex items-center justify-center rounded-xl" style="width:40px;height:40px;background:#f1f7f9">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475e66" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 21H4.6c-.56 0-.84 0-1.054-.109a1 1 0 01-.437-.437C3 20.24 3 19.96 3 19.4V3"/>
+              <path d="M7 14l4-4 4 4 6-6"/>
+            </svg>
+          </div>
+          <div>
+            <p class="text-sm font-semibold" style="color:#1c3036">Insight Analysis</p>
+            <span class="badge" style="background:#f5f3ff;color:#7c3aed">Campaign Manager</span>
+          </div>
+        </div>
+        <p class="text-xs" style="color:#677b82">Monitor brand performance across retail chains with sales KPIs, shopper behavior analysis, and segmentation. Build target audiences for campaign activation.</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="badge" style="background:#eff6ff;color:#0c67ff">Sales KPIs</span>
+          <span class="badge" style="background:#f5f3ff;color:#7c3aed">Shoppers</span>
+          <span class="badge" style="background:#ecfdf3;color:#12b76a">Segmentation</span>
+          <span class="badge" style="background:#fef3c7;color:#d97706">Audiences</span>
+        </div>
+      </a>
+
+      <!-- Performance Monitoring -->
+      <a href="performance-monitoring.html" class="card">
+        <div class="flex items-center gap-2">
+          <div class="flex items-center justify-center rounded-xl" style="width:40px;height:40px;background:#f1f7f9">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#475e66" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/>
+            </svg>
+          </div>
+          <div>
+            <p class="text-sm font-semibold" style="color:#1c3036">Performance Monitoring</p>
+            <span class="badge" style="background:#f5f3ff;color:#7c3aed">Campaign Manager</span>
+          </div>
+        </div>
+        <p class="text-xs" style="color:#677b82">Campaign performance tracking with ROI, ROAS, incremental sales vs. control. Brand/SKU breakdown, shopper behavior impact, and client dynamics (gained/lost/over-under consumed).</p>
+        <div class="flex flex-wrap gap-1.5">
+          <span class="badge" style="background:#ecfdf3;color:#12b76a">ROI / ROAS</span>
+          <span class="badge" style="background:#eff6ff;color:#0c67ff">Incremental</span>
+          <span class="badge" style="background:#f5f3ff;color:#7c3aed">Behavior</span>
+          <span class="badge" style="background:#e0f2fe;color:#0ea5e9">Dynamics</span>
+        </div>
+      </a>
+
+    </div>
+  </main>
+</body>
+</html>
